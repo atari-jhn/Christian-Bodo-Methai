@@ -1,0 +1,27 @@
+[
+  {
+    "id": 1,
+    "title": "Example Song Title",
+    "genre": "Example Category",
+    "author": "Example Author",
+    "parts": [
+      { "type": "chorus", "text": "First line of the chorus\nSecond line of the chorus" },
+      { "type": "verse1", "text": "First line of verse one\nSecond line of verse one\n\nA second stanza inside the same verse" },
+      { "type": "verse2", "text": "First line of verse two\nSecond line of verse two" }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Another Example Title",
+    "genre": "Example Category",
+    "parts": [
+      { "type": "verse1", "text": "A song without an author simply leaves the field out" }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "",
+    "genre": "",
+    "parts": []
+  }
+]

@@ -1,0 +1,36 @@
+# ── Gradle / build output ──
+.gradle/
+build/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+out/
+gen/
+bin/
+
+# ── Local configuration (SDK path, secrets) ──
+local.properties
+
+# ── Android Studio / IntelliJ ──
+.idea/
+*.iml
+.navigation/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# ── Signing keys: never commit these ──
+*.jks
+*.keystore
+keystore.properties
+signing.properties
+
+# ── Logs and OS files ──
+*.log
+.DS_Store
+Thumbs.db
+
+# ── Hymn lyrics ──
+app/src/main/assets/songs.json
